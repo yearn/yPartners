@@ -5,6 +5,6 @@
   "compatibility_date": "2026-11-10",
   "compatibility_flags": ["nodejs_compat"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
-  "workers_dev": true,
+  "workers_dev": false,
   "env": { "preview": { "workers_dev": true } }
 }
