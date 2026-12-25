@@ -219,7 +219,7 @@ After adding your partner, rebuild the app with `bun run build` and the new dash
 
 - Yearn Vision-driven chart aggregation is currently disabled; the large historical chart fetch block in `components/dashboard/DashboardTabsWrapper.tsx` is commented out.
 - `usePartner` currently returns an empty `vaults` object (legacy Yearn Vision data path disabled), so per-vault tabs and charts are not populated from that source.
-- The dashboard currently relies on the local `/api/partner-tvl`, `/api/partner-fees`, and `/api/vault-asset` routes for totals; these endpoints are the supported path while the legacy Yearn Vision flow is commented out.
+- The dashboard currently relies on the local `/api/partner-tvl`, `/api/partner-fees`, and `/api/vault-assets` routes for totals; these endpoints are the supported path while the legacy Yearn Vision flow is commented out.
 - The "All time" time window button is disabled in the dashboard.
 - The "Total" vault dropdown option is hidden due to bugs in multi-vault aggregation.
 - Archive RPC calls for historical price-per-share can be slow; public fallback RPCs may not support all historical block queries.
